@@ -38,7 +38,7 @@ Num jogo importante, há muito mais gente a ver ao mesmo tempo do que numa terç
 
 ## Se mesmo assim cortar
 
-Se os cortes acontecem em todos os jogos grandes, apesar desta checklist, o problema já não está em sua casa: é sinal de que o serviço não aguenta as horas de pico. Antes de pagar um plano longo, teste a estabilidade precisamente numa noite de jogo. Há um guia útil sobre [IPTV para ver futebol em Portugal](https://www.iptv-pt.pt/blog/iptv-para-ver-futebol-portugal), com os canais desportivos e o que perguntar ao fornecedor antes de subscrever.
+Se os cortes acontecem em todos os jogos grandes, apesar desta checklist, o problema já não está em sua casa: é sinal de que o serviço não aguenta as horas de pico. Antes de pagar um plano longo, teste a estabilidade precisamente numa noite de jogo. Há um guia útil sobre [IPTV para ver futebol em Portugal](https://iptv-pt.pt/blog/iptv-para-ver-futebol-portugal), com os canais desportivos e o que perguntar ao fornecedor antes de subscrever.
 
 Confirme também na nossa [lista de canais](/canais) os canais desportivos incluídos e, se precisar de ajuda a configurar o aparelho, siga a página de [configuração de IPTV](/iptv-setup).
 

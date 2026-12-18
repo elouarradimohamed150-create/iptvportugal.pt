@@ -39,7 +39,7 @@ Este último ponto evita metade das chamadas: muitas vezes basta reiniciar.
 
 ## Escolher um serviço com quem eles possam falar
 
-Para pessoas mais velhas, o suporte conta mais do que o número de canais. Prefira um serviço com atendimento em português, por WhatsApp ou telefone, que responda em minutos e não por formulário. Se ainda estão a escolher, vale a pena considerar um serviço de [IPTV Portugal com suporte em português](https://www.iptv-pt.pt/) e com planos sem fidelização, para poderem experimentar sem compromisso. Confirme também na [lista de canais](/canais) que os canais da conversa estão lá.
+Para pessoas mais velhas, o suporte conta mais do que o número de canais. Prefira um serviço com atendimento em português, por WhatsApp ou telefone, que responda em minutos e não por formulário. Se ainda estão a escolher, vale a pena considerar um serviço de [IPTV Portugal com suporte em português](https://iptv-pt.pt/) e com planos sem fidelização, para poderem experimentar sem compromisso. Confirme também na [lista de canais](/canais) que os canais da conversa estão lá.
 
 ## Depois da instalação: a primeira semana
 
